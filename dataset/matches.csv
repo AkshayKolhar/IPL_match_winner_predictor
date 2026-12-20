@@ -1,0 +1,71 @@
+season,city,team1,team2,toss_winner,toss_decision,venue,winner
+2010, Mumbai, Mumbai Indians, Chennai Super Kings, Mumbai Indians, bat, Wankhede Stadium, Mumbai Indians
+2010, Bangalore, Royal Challengers Bangalore, Deccan Chargers, Royal Challengers Bangalore, field, M Chinnaswamy Stadium, Royal Challengers Bangalore
+2010, Chennai, Chennai Super Kings, Kolkata Knight Riders, Chennai Super Kings, bat, MA Chidambaram Stadium, Chennai Super Kings
+2010, Durban, Kolkata Knight Riders, Royal Challengers Bangalore, Kolkata Knight Riders, field, Kingsmead, Kolkata Knight Riders
+2010, Mumbai, Deccan Chargers, Mumbai Indians, Deccan Chargers, bat, Wankhede Stadium, Mumbai Indians
+2011, Chennai, Chennai Super Kings, Royal Challengers Bangalore, Chennai Super Kings, bat, MA Chidambaram Stadium, Chennai Super Kings
+2011, Kolkata, Kolkata Knight Riders, Mumbai Indians, Mumbai Indians, field, Eden Gardens, Kolkata Knight Riders
+2011, Mumbai, Mumbai Indians, Royal Challengers Bangalore, Mumbai Indians, bat, Wankhede Stadium, Mumbai Indians
+2011, Mohali, Punjab Kings, Chennai Super Kings, Chennai Super Kings, field, PCA Stadium, Chennai Super Kings
+2011, Hyderabad, Deccan Chargers, Rajasthan Royals, Rajasthan Royals, field, Rajiv Gandhi International Stadium, Deccan Chargers
+2012, Chennai, Chennai Super Kings, Mumbai Indians, Chennai Super Kings, field, MA Chidambaram Stadium, Chennai Super Kings
+2012, Kolkata, Kolkata Knight Riders, Delhi Capitals, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2012, Jaipur, Rajasthan Royals, Kings XI Punjab, Rajasthan Royals, field, Sawai Mansingh Stadium, Rajasthan Royals
+2012, Bangalore, Royal Challengers Bangalore, Chennai Super Kings, Chennai Super Kings, bat, M Chinnaswamy Stadium, Chennai Super Kings
+2012, Mumbai, Mumbai Indians, Chennai Super Kings, Chennai Super Kings, field, Wankhede Stadium, Mumbai Indians
+2013, Chennai, Chennai Super Kings, Mumbai Indians, Mumbai Indians, field, MA Chidambaram Stadium, Chennai Super Kings
+2013, Kolkata, Kolkata Knight Riders, Chennai Super Kings, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2013, Jaipur, Rajasthan Royals, Chennai Super Kings, Rajasthan Royals, field, Sawai Mansingh Stadium, Chennai Super Kings
+2013, Bangalore, Royal Challengers Bangalore, Mumbai Indians, Mumbai Indians, field, M Chinnaswamy Stadium, Mumbai Indians
+2013, Hyderabad, Sunrisers Hyderabad, Chennai Super Kings, Sunrisers Hyderabad, bat, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2014, Bengaluru, Kolkata Knight Riders, Kings XI Punjab, Kolkata Knight Riders, field, M Chinnaswamy Stadium, Kolkata Knight Riders
+2014, Dubai, Chennai Super Kings, Kings XI Punjab, Chennai Super Kings, field, Dubai International Cricket Stadium, Chennai Super Kings
+2014, Mumbai, Mumbai Indians, Chennai Super Kings, Mumbai Indians, bat, Wankhede Stadium, Mumbai Indians
+2014, Bangalore, Royal Challengers Bangalore, Kings XI Punjab, Royal Challengers Bangalore, field, M Chinnaswamy Stadium, Royal Challengers Bangalore
+2014, Hyderabad, Sunrisers Hyderabad, Chennai Super Kings, Chennai Super Kings, field, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2015, Kolkata, Kolkata Knight Riders, Chennai Super Kings, Chennai Super Kings, field, Eden Gardens, Chennai Super Kings
+2015, Mumbai, Mumbai Indians, Chennai Super Kings, Chennai Super Kings, field, Wankhede Stadium, Mumbai Indians
+2015, Bengaluru, Royal Challengers Bangalore, Kings XI Punjab, Kings XI Punjab, field, M Chinnaswamy Stadium, Royal Challengers Bangalore
+2015, Delhi, Delhi Daredevils, Chennai Super Kings, Chennai Super Kings, field, Feroz Shah Kotla, Chennai Super Kings
+2015, Hyderabad, Sunrisers Hyderabad, Mumbai Indians, Mumbai Indians, field, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2016, Bengaluru, Royal Challengers Bangalore, Sunrisers Hyderabad, Sunrisers Hyderabad, field, M Chinnaswamy Stadium, Sunrisers Hyderabad
+2016, Mumbai, Mumbai Indians, Gujarat Lions, Gujarat Lions, field, Wankhede Stadium, Mumbai Indians
+2016, Kolkata, Kolkata Knight Riders, Gujarat Lions, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2016, Hyderabad, Sunrisers Hyderabad, Royal Challengers Bangalore, Sunrisers Hyderabad, bat, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2016, Delhi, Delhi Daredevils, Gujarat Lions, Gujarat Lions, field, Feroz Shah Kotla, Delhi Daredevils
+2017, Pune, Rising Pune Supergiant, Mumbai Indians, Mumbai Indians, field, Maharashtra Cricket Association Stadium, Mumbai Indians
+2017, Bengaluru, Royal Challengers Bangalore, Sunrisers Hyderabad, Sunrisers Hyderabad, field, M Chinnaswamy Stadium, Sunrisers Hyderabad
+2017, Kolkata, Kolkata Knight Riders, Kings XI Punjab, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2017, Hyderabad, Sunrisers Hyderabad, Kolkata Knight Riders, Kolkata Knight Riders, field, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2017, Mumbai, Mumbai Indians, Rising Pune Supergiant, Rising Pune Supergiant, field, Wankhede Stadium, Mumbai Indians
+2018, Mumbai, Mumbai Indians, Chennai Super Kings, Chennai Super Kings, field, Wankhede Stadium, Chennai Super Kings
+2018, Pune, Chennai Super Kings, Sunrisers Hyderabad, Sunrisers Hyderabad, field, Maharashtra Cricket Association Stadium, Chennai Super Kings
+2018, Kolkata, Kolkata Knight Riders, Kings XI Punjab, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2018, Bengaluru, Royal Challengers Bangalore, Chennai Super Kings, Chennai Super Kings, field, M Chinnaswamy Stadium, Chennai Super Kings
+2018, Hyderabad, Sunrisers Hyderabad, Chennai Super Kings, Chennai Super Kings, field, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2019, Chennai, Chennai Super Kings, Mumbai Indians, Chennai Super Kings, bat, MA Chidambaram Stadium, Mumbai Indians
+2019, Kolkata, Kolkata Knight Riders, Chennai Super Kings, Chennai Super Kings, field, Eden Gardens, Kolkata Knight Riders
+2019, Mumbai, Mumbai Indians, Delhi Capitals, Mumbai Indians, field, Wankhede Stadium, Mumbai Indians
+2019, Bengaluru, Royal Challengers Bangalore, Sunrisers Hyderabad, Sunrisers Hyderabad, field, M Chinnaswamy Stadium, Sunrisers Hyderabad
+2019, Hyderabad, Sunrisers Hyderabad, Mumbai Indians, Mumbai Indians, field, Rajiv Gandhi International Stadium, Sunrisers Hyderabad
+2020, Dubai, Mumbai Indians, Delhi Capitals, Mumbai Indians, field, Dubai International Cricket Stadium, Mumbai Indians
+2020, Abu Dhabi, Chennai Super Kings, Kings XI Punjab, Chennai Super Kings, field, Sheikh Zayed Stadium, Chennai Super Kings
+2020, Sharjah, Sunrisers Hyderabad, Royal Challengers Bangalore, Royal Challengers Bangalore, field, Sharjah Cricket Stadium, Sunrisers Hyderabad
+2020, Dubai, Kolkata Knight Riders, Mumbai Indians, Mumbai Indians, field, Dubai International Cricket Stadium, Mumbai Indians
+2020, Abu Dhabi, Delhi Capitals, Sunrisers Hyderabad, Sunrisers Hyderabad, field, Sheikh Zayed Stadium, Delhi Capitals
+2021, Chennai, Chennai Super Kings, Kolkata Knight Riders, Chennai Super Kings, field, MA Chidambaram Stadium, Chennai Super Kings
+2021, Ahmedabad, Mumbai Indians, Royal Challengers Bangalore, Mumbai Indians, field, Narendra Modi Stadium, Mumbai Indians
+2021, Kolkata, Kolkata Knight Riders, Chennai Super Kings, Chennai Super Kings, field, Eden Gardens, Kolkata Knight Riders
+2021, Dubai, Delhi Capitals, Chennai Super Kings, Delhi Capitals, field, Dubai International Cricket Stadium, Chennai Super Kings
+2021, Mumbai, Mumbai Indians, Chennai Super Kings, Mumbai Indians, bat, Wankhede Stadium, Mumbai Indians
+2022, Mumbai, Gujarat Titans, Rajasthan Royals, Rajasthan Royals, field, Wankhede Stadium, Gujarat Titans
+2022, Kolkata, Kolkata Knight Riders, Chennai Super Kings, Kolkata Knight Riders, field, Eden Gardens, Kolkata Knight Riders
+2022, Bengaluru, Royal Challengers Bangalore, Lucknow Super Giants, Royal Challengers Bangalore, field, M Chinnaswamy Stadium, Royal Challengers Bangalore
+2022, Ahmedabad, Gujarat Titans, Rajasthan Royals, Gujarat Titans, bat, Narendra Modi Stadium, Gujarat Titans
+2022, Mumbai, Mumbai Indians, Delhi Capitals, Delhi Capitals, field, Wankhede Stadium, Mumbai Indians
+2023, Ahmedabad, Gujarat Titans, Chennai Super Kings, Gujarat Titans, field, Narendra Modi Stadium, Gujarat Titans
+2023, Mumbai, Mumbai Indians, Royal Challengers Bangalore, Mumbai Indians, field, Wankhede Stadium, Mumbai Indians
+2023, Jaipur, Rajasthan Royals, Chennai Super Kings, Rajasthan Royals, field, Sawai Mansingh Stadium, Rajasthan Royals
+2023, Chennai, Chennai Super Kings, Mumbai Indians, Chennai Super Kings, bat, MA Chidambaram Stadium, Chennai Super Kings
+2023, Bengaluru, Royal Challengers Bangalore, Kolkata Knight Riders, Kolkata Knight Riders, field, M Chinnaswamy Stadium, Kolkata Knight Riders
